@@ -1,0 +1,37 @@
+[server]
+port = 4444
+
+[sessionQueue]
+session-request-timeout = 300
+session-retry-interval = 5
+
+[node]
+detect-drivers = false
+
+[[nodes]]
+uri = "http://localhost:5555"
+maxSessions = 1
+
+[nodes.relay]
+url = "http://127.0.0.1:4723"
+status-endpoint = "/status"
+
+[[nodes.relay.configs]]
+platformName = "ANDROID"
+"appium:automationName" = "UiAutomator2"
+"appium:deviceName" = "emulator-5554"
+"appium:udid" = "emulator-5554"
+
+[[nodes]]
+uri = "http://localhost:5556"
+maxSessions = 1
+
+[nodes.relay]
+url = "http://127.0.0.1:4725"
+status-endpoint = "/status"
+
+[[nodes.relay.configs]]
+platformName = "ANDROID"
+"appium:automationName" = "UiAutomator2"
+"appium:deviceName" = "emulator-5556"
+"appium:udid" = "emulator-5556"

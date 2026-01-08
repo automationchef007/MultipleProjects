@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Dynamic Distribution Suite" parallel="methods" thread-count="2">
+    
+    <test name="Mobile_Tests">
+        <classes>
+            <class name="com.example.mobile.DynamicSettingsTest"/>
+        </classes>
+    </test>
+    
+</suite>

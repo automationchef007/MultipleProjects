@@ -1,0 +1,20 @@
+{
+  "capabilities": [
+    {
+      "platformName": "ANDROID",
+      "appium:automationName": "UiAutomator2",
+      "appium:deviceName": "emulator-5554",
+      "appium:udid": "emulator-5554",
+      "maxInstances": 1
+    }
+  ],
+  "configuration": {
+    "url": "http://127.0.0.1:4723",
+    "host": "127.0.0.1",
+    "port": 4723,
+    "maxSession": 1,
+    "register": true,
+    "registerCycle": 5000,
+    "hub": "http://127.0.0.1:4444/"
+  }
+}

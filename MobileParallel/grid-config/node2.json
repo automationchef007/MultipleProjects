@@ -1,0 +1,16 @@
+{
+  "capabilities": [
+    {
+      "platformName": "ANDROID",
+      "appium:automationName": "UiAutomator2",
+      "appium:deviceName": "emulator-5556",
+      "appium:udid": "emulator-5556",
+      "appium:systemPort": 8201
+    }
+  ],
+  "port": 5556,
+  "relay": {
+    "url": "http://127.0.0.1:4725",
+    "status-endpoint": "/status"
+  }
+}
